@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a8ce1203862d704191f7178761fab8c, type: 3}
+  m_Name: Q10
+  m_EditorClassIdentifier: 
+  questionText: 'The text mentions that another reason for cost savings through BPO
+    is:'
+  options:
+  - Labor costs are generally higher in other countries.
+  - The company has to hire more employees to manage the outsourced work.
+  - Labor costs are lower in different countries.
+  - The quality of work done by third parties is always lower.
+  correctOptionIndex: 2
+  explanation: labour costs are lower in different countries.

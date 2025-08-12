@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a8ce1203862d704191f7178761fab8c, type: 3}
+  m_Name: Q13
+  m_EditorClassIdentifier: 
+  questionText: Which is a major advantage of internet advertising?
+  options:
+  - Works without electricity
+  - Available even to those without computers
+  - ' Access to global audience anytime'
+  - Does not require internet access
+  correctOptionIndex: 2
+  explanation: Internet ads can be viewed 24/7, globally, and as per the user's convenience
+    and interest.

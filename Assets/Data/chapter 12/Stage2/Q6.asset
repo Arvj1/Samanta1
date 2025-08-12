@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a8ce1203862d704191f7178761fab8c, type: 3}
+  m_Name: Q6
+  m_EditorClassIdentifier: 
+  questionText: What is a key difference between hire purchase and instalment payment?
+  options:
+  - Goods are delivered after all payments
+  - Ownership remains with the buyer in instalment system
+  - Instalments are not allowed
+  - Buyer can't return the goods
+  correctOptionIndex: 1
+  explanation: In instalment payment, ownership transfers immediately even though
+    payment is deferred.

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a8ce1203862d704191f7178761fab8c, type: 3}
+  m_Name: Q1
+  m_EditorClassIdentifier: 
+  questionText: According to the text, what is "outsourcing"?
+  options:
+  - Training employees within the company.
+  - Hiring a third party to perform tasks, handle operations, or provide services.
+  - Expanding the company's internal departments.
+  - Developing new products and services internally.
+  correctOptionIndex: 1
+  explanation: 'Hiring a third party to perform tasks, handle operations, or provide
+    services.
+
+    Explanation: The text defines outsourcing as "a business practice
+    in which a company hires a third party to perform tasks, handle operations or
+    provide services'

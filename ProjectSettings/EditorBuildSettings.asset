@@ -1,0 +1,131 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/InitialScene.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/Chapter2/CH2_Instruction.unity
+    guid: 5424cf910931c444689baca96cb01469
+  - enabled: 1
+    path: Assets/Scenes/Chapter2/CH2ST1.unity
+    guid: 795438c95b5139c4f8f299e998e54991
+  - enabled: 1
+    path: Assets/Scenes/Chapter2/CH2ST2.unity
+    guid: f0bc90b6d4116644cb4d26d241d06c7f
+  - enabled: 1
+    path: Assets/Scenes/Chapter2/CH2ST3.unity
+    guid: 4d75e1aa82fecb34cb9f7dc484283241
+  - enabled: 1
+    path: Assets/Scenes/Chapter3/CH3_Instruction.unity
+    guid: 05da936782d4b6348bf115c7b5a20bd2
+  - enabled: 1
+    path: Assets/Scenes/Chapter3/CH3ST1.unity
+    guid: 393135cbc95be3444af583c13794584d
+  - enabled: 1
+    path: Assets/Scenes/Chapter3/CH3ST2.unity
+    guid: edf43c45fc71b434587520cff3ddcd53
+  - enabled: 1
+    path: Assets/Scenes/Chapter4/CH4_Instruction.unity
+    guid: f1fb0a8da7e903c4ab4e7bbfe62b7be6
+  - enabled: 1
+    path: Assets/Scenes/Chapter4/CH4ST1.unity
+    guid: ec50c427841755149a6019f4ae9e819e
+  - enabled: 1
+    path: Assets/Scenes/Chapter4/CH4ST2.unity
+    guid: de820284172e48141a1d0157e908bee8
+  - enabled: 1
+    path: Assets/Scenes/Chapter5/CH5_Instruction.unity
+    guid: 9ee7fc8a59ef12947882a4f7b7f0773b
+  - enabled: 1
+    path: Assets/Scenes/Chapter5/CH5ST1.unity
+    guid: a2f532a6d2d9fae48bb3e214802388f2
+  - enabled: 1
+    path: Assets/Scenes/Chapter5/CH5ST2.unity
+    guid: 669418330002c5c43ace3be6ef0dc52d
+  - enabled: 1
+    path: Assets/Scenes/Chapter6/CH6_Instruction.unity
+    guid: e8a77b0b66deebe48919742d4ea7d0b2
+  - enabled: 1
+    path: Assets/Scenes/Chapter6/CH6ST1.unity
+    guid: d344b4b053f00ac4d8eaa2c56dfa02d6
+  - enabled: 1
+    path: Assets/Scenes/Chapter6/CH6ST2.unity
+    guid: f9dac6f03808d384a87f3a00b04df8af
+  - enabled: 1
+    path: Assets/Scenes/Chapter7/CH7_Instruction.unity
+    guid: a52c27ffea6c7684784a78e365b4f3bb
+  - enabled: 1
+    path: Assets/Scenes/Chapter7/CH7ST1.unity
+    guid: 8c1dc73ad8b8f9d4785fda022008cb64
+  - enabled: 1
+    path: Assets/Scenes/Chapter8/CH8_Instruction.unity
+    guid: 206974ede8c00e64a9b8ca84663778bf
+  - enabled: 1
+    path: Assets/Scenes/Chapter8/CH8ST1.unity
+    guid: c8a89ea38459bce449d421d1b68697b7
+  - enabled: 1
+    path: Assets/Scenes/Chapter8/CH8ST2.unity
+    guid: 9c9ed72f9b6ca2f439f7b536cfacc0e7
+  - enabled: 1
+    path: Assets/Scenes/Chapter9/CH9_Instruction.unity
+    guid: 49bdbb0d791ad9541b28509e338d459e
+  - enabled: 1
+    path: Assets/Scenes/Chapter9/CH9ST1.unity
+    guid: 19be2aa4d5c1d8a44aee6a95c5d215e9
+  - enabled: 1
+    path: Assets/Scenes/Chapter10/CH10_Instruction.unity
+    guid: ee864ef11eea5714b949691483377ec4
+  - enabled: 1
+    path: Assets/Scenes/Chapter10/CH10ST1.unity
+    guid: 6b9e408a733cb7840bffeb1c715a4a86
+  - enabled: 1
+    path: Assets/Scenes/Chapter10/CH10ST2.unity
+    guid: 0a412b5e3706ee7459604e7509aac3bc
+  - enabled: 1
+    path: Assets/Scenes/Chapter11/CH11_Instruction.unity
+    guid: 3738128122d8db4478689f9e42cb56f9
+  - enabled: 1
+    path: Assets/Scenes/Chapter11/CH11ST1.unity
+    guid: 1912b988361eaf646ba74115389ed30c
+  - enabled: 1
+    path: Assets/Scenes/Chapter12/CH12_Instruction.unity
+    guid: ca05fa2f4f2758242a5211bad67d528a
+  - enabled: 1
+    path: Assets/Scenes/Chapter12/CH12ST1.unity
+    guid: 838a648f513e802419dc9ea1ee086d59
+  - enabled: 1
+    path: Assets/Scenes/Chapter13/CH13_Instruction.unity
+    guid: 3e0561f6b206bfe489152ef9942f77e1
+  - enabled: 1
+    path: Assets/Scenes/Chapter13/CH13ST1.unity
+    guid: b4433a64bffd1834d8cd1823ce2a68f2
+  - enabled: 1
+    path: Assets/Scenes/Chapter13/CH13ST2.unity
+    guid: 05104c71916a2ca49ac542cd3bd5b94f
+  - enabled: 1
+    path: Assets/Scenes/Chapter14/CH14_Instruction.unity
+    guid: 95906774750da0341980001c8120a7e0
+  - enabled: 1
+    path: Assets/Scenes/Chapter14/CH14ST1.unity
+    guid: 3e9dde136224f4f4ca38affae415269d
+  - enabled: 1
+    path: Assets/Scenes/Chapter14/CH14ST2.unity
+    guid: 89be2d8d826c3ff40aeb369432980b33
+  - enabled: 1
+    path: Assets/Scenes/Chapter15/CH15_Instruction.unity
+    guid: 5993db82a4bcabd42a22b6991802b87c
+  - enabled: 1
+    path: Assets/Scenes/Chapter15/CH15ST1.unity
+    guid: 61795a7abfde48e459bff8b9459295fc
+  - enabled: 1
+    path: Assets/Scenes/Chapter15/CH15ST2.unity
+    guid: 03c07ddf25b1b2243b9e9250e6e7207b
+  - enabled: 1
+    path: Assets/Scenes/Gameover.unity
+    guid: 639f728b84e7a734cbdd0223aa7e3937
+  m_configObjects: {}

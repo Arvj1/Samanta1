@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a8ce1203862d704191f7178761fab8c, type: 3}
+  m_Name: Q8
+  m_EditorClassIdentifier: 
+  questionText: 'Why is storage an important function of both wholesalers and retailers?
+
+'
+  options:
+  - It increases taxes
+  - It reduces the variety of goods
+  - It ensures ready supply of goods
+  - It eliminates competition
+  correctOptionIndex: 2
+  explanation: Storage ensures products are available when needed, avoiding delays
+    or spoilage.
